@@ -1,0 +1,280 @@
+//Task01
+
+
+import java.util.Scanner;
+public class Assignment06{
+  public static void main(String [] args){
+  Scanner sc= new Scanner(System.in);
+  String input= sc.nextLine();
+  String output ="";     //ekta empty string jaate small letter theke alada jaygay store kore capital letter banano jay
+  for(int i=0; i<input.length(); i++){     //s1.length() e equal newa hoynai karon index 0 theke start hoy & i refers to index number
+  char ch= input.charAt(i);     //individual letter pawa jabe .charAt()use korle 
+  int conv= (int)ch;      //character gula ke ascii value te convert korlam
+  if(conv>=97 && conv<=122){     //checking if eta small or capital letter, only small letter hole loop e dhukbe 
+  int capascii=conv-32;     //small theke capital letter bananor jonno ascii value theke 32 minus
+   output=output+(char)capascii;    //capital er ascii theke capital letter e convert
+  }
+  else{
+  output=output+ch;     // age theke capital letter thakle shetai thakbe
+  }
+  }
+  System.out.print(output); 
+}
+}
+
+
+
+//Task02
+
+
+import java.util.Scanner;
+public class Assignment06{
+public static void main(String [] args){
+Scanner sc= new Scanner(System.in);
+String input= sc.nextLine();
+for(int i=input.length()-1; i>=0; i--){    
+char ch= input.charAt(i);    
+
+System.out.print(ch);
+}
+}
+}
+
+
+
+//Task03
+
+
+import java.util.Scanner;
+public class Assignment06{
+public static void main(String [] args){
+Scanner sc= new Scanner(System.in);
+String input= sc.nextLine();
+String output="";
+boolean flag=false;
+for(int i=input.length()-1; i>=0; i--){    
+char ch = input.charAt(i);    
+output=output+ch;
+if(input.equals(output)){
+flag=true;
+}
+else{
+flag=false;
+}
+}
+if(flag==true){
+System.out.print("true");
+}
+if(flag==false){
+System.out.print("false");
+}
+}
+}
+
+
+
+//Task04
+
+
+import java.util.Scanner;
+public class Assignment06{
+public static void main(String [] args){
+Scanner sc= new Scanner(System.in);
+String input= sc.nextLine();
+char split= sc.next().charAt(0);
+String output="";
+for(int i=0; i<input.length();i++){
+char ch=input.charAt(i);
+if(input.charAt(i)==split){
+System.out.println(output);
+output="";
+continue;
+}
+output=output+ch;
+}
+System.out.println(output);
+}
+}
+
+
+
+//Task05
+
+
+import java.util.Scanner;
+public class Assignment06{
+public static void main(String [] args){
+Scanner sc= new Scanner(System.in);
+String input= sc.nextLine();
+String word="";
+for(int i=input.length()-1; i>=0; i--){    
+char ch= input.charAt(i);    
+int convert=(int)ch;
+if(convert==32){
+  System.out.print(word+ " ");
+ word="";
+  continue;
+}
+
+word=ch+word;
+if(i==0){
+System.out.print(word);
+} 
+}
+}
+}
+
+
+
+//Task06
+
+
+import java.util.Scanner;
+public class Assignment06{
+public static void main(String [] args){
+Scanner sc= new Scanner(System.in);
+String input= sc.nextLine();
+int vowcount=0;
+int consocount=0;
+for(int i=0; i<input.length(); i++){    
+  char ch= input.charAt(i); 
+  if(ch=='a'|| ch=='e' ||ch=='i' ||ch=='o' || ch=='u'){
+  vowcount++;
+  }
+  else{
+  consocount++;
+  }
+}
+if(vowcount%3==0 && consocount%5==0){
+System.out.println("Aaarr! Me Plunder!!");
+}
+else{
+System.out.println("Blimey! No Plunder!!");
+}
+}
+}
+
+
+
+//Task7
+
+
+import java.util.Scanner;
+public class Assignment06{
+public static void main(String [] args){
+Scanner sc= new Scanner(System.in);
+String input1= sc.nextLine();
+String input2= sc.nextLine();
+boolean flag=false;
+String output="";
+for(int i=0; i<input1.length(); i++){
+  for(int j=0; j<input2.length(); j++){
+    if(input1.charAt(i)==input2.charAt(j)){
+    flag=true;
+    }
+  }
+  if(flag==false){
+  output=output+input1.charAt(i);
+  }
+  flag=false;
+}
+for(int p=0; p<input2.length(); p++){
+  for(int q=0; q<input1.length(); q++){
+    if(input2.charAt(p)==input1.charAt(q)){
+    flag=true;
+    }
+  }
+  if(flag==false){
+  output=output+input2.charAt(p);
+  }
+  flag=false;
+}
+String extra="";
+for(int o=0; o<output.length(); o++){
+  char ch= output.charAt(o); 
+  int conv= (int)ch;
+  if(conv>=65 && conv<=90){
+  } 
+  else{
+  int smallascii=conv-32;
+    extra=extra+(char)smallascii;
+     }    
+  }
+  System.out.print(extra);
+  
+}
+}
+
+
+
+//Task08
+
+
+import java.util.Scanner;
+public class practice05{
+public static void main(String [] args){
+Scanner sc= new Scanner(System.in);
+String input= sc.nextLine();
+String output="";
+int lettercount=0; //jaate just letter er uppercase and lower case e ber korte pari
+for(int i=0; i<input.length(); i++){
+char ch= input.charAt(i);
+int conv=(int)ch;
+if( conv>=65 && conv<=90 || conv>=97 && conv<=122){ //just upper and lower case gulai condition e dhukbe
+  if(lettercount%2==0){  //0,2,4 erokom jaygay thaka letter gulai eitay dhukbe
+    if(conv>=65 && conv<=90){ //ekhane uppercase thakle lower case banaite hobe
+     conv=conv+32; 
+    }
+  }
+    else{  //1,3,5 erokom jaygar letter gula eitay dhukbe
+      if(conv>=97 && conv<=122){  //ekhane lowercase thakle upper case banaite hobe
+        conv=conv-32;
+      }
+    }
+     output += (char)conv; //ascii value k char e nilam
+        lettercount++; //lettercount baray dilam
+  }
+else{
+ output += ch;  //jodi upper or lower konotai na hoy taile ekhane ashbe
+}
+}
+System.out.println(output);
+}
+}
+
+
+
+
+
+
+
+//Task09
+
+
+import java.util.Scanner;
+public class Assignment06{
+public static void main(String [] args){
+Scanner sc= new Scanner(System.in);
+String input= sc.nextLine();
+boolean strong=false;
+for(int j=0; j<input.length(); j++){
+char ch= input.charAt(j); 
+int convert=(int)ch;
+if((input.length()>=8) && (ch>='A' || ch<='Z') && (ch>='a' || ch<='z') && (ch>=0 && ch<=9) && (ch!= ' ')){
+strong=true;
+}
+else{
+strong=false;
+}
+}
+if(strong=true){
+System.out.println("True");
+}
+ else {
+System.out.println("False");
+}
+}
+}
+
+
+  

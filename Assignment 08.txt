@@ -1,0 +1,313 @@
+//Task 01
+
+
+import java.util.Scanner;
+public class Assignment08{
+  public static void main(String [] args){
+evenChecker(10);
+  boolean result= isEven(10);
+  boolean result2= isPos(-5);
+  System.out.println(result);
+ System.out.println(result2);
+ sequence(-7);
+  }
+
+//A
+ public static void evenChecker(int num){
+      if(num%2==0){
+      System.out.println("Even!!");
+      }
+      else{
+            System.out.println("Odd!!");
+      }
+    } 
+ 
+ //B 
+  public static boolean isEven(int num){
+  if(num%2==0){
+  return true;
+  }
+  else{
+  return false;
+  }
+  }
+
+ //C
+  public static boolean isPos(int num){
+    if(num>0){
+    return true;
+    }
+    else{
+    return false;
+    }
+  } 
+
+//D
+  public static void sequence(int n){
+    if (isPos(n)){
+    for(int i=0; i<=n; i++){
+      if( isEven(i)){
+        System.out.print(i+" ");
+    }
+    }
+  }
+    else{
+    for(int i=n; i<=-1; i++){
+     if(isEven(i)==false) 
+    System.out.print(i+" ");
+    }
+   }
+  }
+}
+
+
+
+//Task 02
+
+
+import java.util.Scanner;
+public class Assignment08{
+  public static void main(String [] args){
+   double area = circleArea(5);
+     System.out.println(area);
+  double volume = sphereVolume(5.0);
+System.out.println(volume);
+findSpace(5,"sphere");
+
+  }
+    
+ //A
+  public static double circleArea(int radius){ 
+  double area= Math.PI*radius*radius;
+   return area; 
+  }
+  
+  //B
+  public static double sphereVolume(double radius){
+  double volume= (4*Math.PI* Math.pow(radius,3.0)/3.0);
+  return volume;
+  }
+  
+  //C
+  public static void findSpace(int diameter, String yay){
+  int radius= diameter/2;
+  if(yay.equals("circle")){
+    double area=circleArea(radius);
+    System.out.println(area);
+  }
+  else if(yay.equals("sphere")){
+  double volume=sphereVolume(radius);
+  System.out.println(volume);
+  }
+  else{
+  System.out.println("Wrong Parameter");
+  }
+}
+}
+
+
+
+
+//Task 03
+
+
+import java.util.Scanner;
+public class Assignment08{
+  public static void main(String [] args){
+ 
+    
+  boolean res = isTriangle(7,5,10);
+System.out.println( res );
+triArea(7,5,10);
+
+
+  }
+ //A 
+  public static boolean isTriangle(int a, int b, int c){
+    if(a+b>c && b+c>a && c+a>b){
+    return true;
+    }
+    else{
+    return false;
+    }
+  }
+
+ //B
+  public static void triArea (int a, int b, int c){
+    
+    if(isTriangle(a,b,c)==true){
+    double s=(a+b+c)/2.0;
+    double area= Math.sqrt(s*(s-a)*(s-b)*(s-c));
+    System.out.println(area);
+    }
+    else{
+    System.out.println("Can't form triangle");
+    }
+  } 
+}
+
+
+
+//Task 04
+
+
+import java.util.Scanner;
+public class Assignment08{
+  public static void main(String [] args){
+boolean check = isPrime(7);
+System.out.println(check);
+boolean check2 = isPerfect(33);
+System.out.println(check2);
+   Scanner sc= new Scanner(System.in);
+  int num=sc.nextInt();
+  int result = special_sum(num);
+System.out.println(result);
+  }
+//A
+    public static boolean isPrime(int n){
+      boolean flag= true;
+      for(int i=2; i<n; i++){
+        if(n%i==0){
+     flag=false;
+     break;
+        }
+      }
+       if(flag==true && n!=1 ){
+        return true;
+        }
+        else{
+        return false;
+        }
+    }
+    
+    
+ //B
+  public static boolean isPerfect(int n){    
+   int sum=0;
+   for(int i=1; i<n; i++){
+     if(n%i==0){
+     sum=sum+i;
+   }
+   }
+   if(sum==n){
+   return true;
+   }
+   else{
+   return false;
+   }
+}
+  
+//C
+  public static int special_sum(int n) { 
+ 
+  int result=0;
+  int sum1=0;
+  int sum2=0;
+  for(int i=0; i<=n ; i++){
+    if(isPrime(i)){
+    sum1=sum1+i;
+    }
+    if(isPerfect(i)){
+    sum2=sum2+i;
+    }
+    }
+    result=sum1+sum2;
+   return result;
+  }
+  }
+
+
+
+//Task 05
+
+
+//A
+import java.util.Scanner;
+public class Assignment08{
+  public static void main(String[] args){
+    showDots(5);
+    System.out.println();
+    show_palindrome(5);
+    System.out.println();
+   showDiamond(5);
+}
+//A
+  public static void showDots(int n){
+     
+    for(int i=1; i<=n; i++){
+    System.out.print("."); 
+    }
+  } 
+
+//B
+  public static void show_palindrome(int n1){
+      for(int i=1; i<=n1; i++){
+    System.out.print(i);
+    }
+    for(int i=n1-1; i>=1; i--){
+    System.out.print(i);
+    }
+     }
+  
+//C
+  public static void showDiamond(int n){
+    for(int i=0; i<n; i++){
+      showDots(n-i-1);
+      show_palindrome(i+1);
+     showDots(n-i-1);
+     System.out.println();
+    }
+    for(int j=n-2; j>=0; j--){
+    showDots(n-j-1);
+      show_palindrome(j+1);
+     showDots(n-j-1);
+     System.out.println();  
+    }
+  } 
+}
+  
+
+
+//Task 06
+
+
+//A
+import java.util.Scanner;
+public class Assignment08{
+  public static void main(String[] args){
+    double t = calcTax(20,18000);
+    System.out.println(t);
+    calcYearlyTax();
+  }
+
+ public static double calcTax(int age, int salary){
+  double tax;
+ if(age < 18 || salary < 10000){
+    return 0.0;
+    } 
+    else if(salary>=10000 && salary<=20000){
+      tax = 0.07 * salary;
+    } 
+    else{
+      tax = 0.14 * salary;
+    }
+    return tax;
+  }
+
+
+//B
+public static void calcYearlyTax() {
+Scanner sc= new Scanner(System.in);
+System.out.println("Enter age: ");
+int age=sc.nextInt();
+double totalyearlytax=0.0;
+System.out.println("Enter salary: ");
+for(int i=1; i<=12; i++){
+int salary=sc.nextInt();
+double monthlytax=calcTax(age, salary);
+System.out.println("Month "+ i+ " tax: "+monthlytax);
+totalyearlytax=totalyearlytax+monthlytax;
+}
+System.out.println("Total Yearly Tax: "+totalyearlytax);
+}
+} 

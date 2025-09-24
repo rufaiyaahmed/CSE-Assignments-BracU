@@ -1,0 +1,327 @@
+//Task1
+
+import java.util.Scanner;
+public class assingment02{
+  public static void main(String [] args){
+ Scanner sc= new Scanner(System.in);
+ System.out.println("Enter a number");
+ int num1= sc.nextInt();
+ System.out.println("Enter a number");
+ int num2= sc.nextInt();
+ System.out.println("Enter a number");
+ int num3= sc.nextInt();
+ if((num1>num2)&& (num1>num3)){
+   System.out.println("Largest number is " + num1);
+ }
+ else if ((num2>num3)&&(num2>num1)){
+ System.out.println("Largest number is " +num2);
+ }
+          else {
+  System.out.println("Largest number is " +num3);
+          }
+          }
+}
+
+
+
+//Task2
+
+import java.util.Scanner;
+public class assingment02{
+  public static void main(String [] args){
+ Scanner sc= new Scanner(System.in);
+ System.out.println("Enter a number");
+ int num= sc.nextInt();
+ if (num>100){
+ System.out.println("This is invalid");
+ }
+ else if (num>=90){
+ System.out.println("Your grade is A");
+ }
+ else if(num>=85){
+ System.out.println("Your grade is A-");
+ }
+ else if(num>=70)  {
+ System.out.println("Your grade is B");
+ }
+ else if (num>=57){
+ System.out.println("Your grade is C");
+ }
+ else if(num>=50){
+ System.out.println("Your grade is D");
+ }
+ else if (num<50){
+   System.out.println("Your grade is F");
+ }
+  }
+}
+
+
+//Task3
+
+import java.util.Scanner;
+public class assingment02{
+  public static void main(String [] args){
+ Scanner sc= new Scanner(System.in);
+ System.out.println("Enter a number");
+int num= sc.nextInt();
+if ((num % 5 ==0) && (num % 7 ==0)){
+  System.out.println("Divisible by Both");
+  }
+else if((num % 5 !=0) && (num % 7 ==0)){
+ System.out.println("Invalid: Divisible by 7 Only");
+  }
+  else if ((num % 5 ==0) && (num % 7 !=0)){
+     System.out.println("Invalid: Divisible by 5 Only");
+  }
+           else {
+     System.out.println("No");      
+      }         
+           }
+}
+
+
+
+
+//Task4
+
+import java.util.Scanner;
+public class assingment02{
+  public static void main(String [] args){
+ Scanner sc= new Scanner(System.in);
+ System.out.println("Enter a year");
+int year= sc.nextInt();
+if(year%400 ==0){
+System.out.println(year +" is a leap year");
+}
+else if ((year%100 !=0)&& (year % 4 ==0)){
+  System.out.println(year +" is a leap year");
+}
+else{
+  System.out.println(year +" is not a leap year");
+}
+  }
+}
+
+
+
+//Task5
+
+import java.util.Scanner;
+public class assingment02{
+  public static void main(String [] args){
+ Scanner sc= new Scanner(System.in);
+ System.out.println("Enter a number");
+int num= sc.nextInt();
+if(num<0){
+System.out.println("Number is negative");
+}
+else if(num==0){
+ System.out.println("Number is zero");
+}
+else if((num>0)&& (num % 2 ==0)){
+System.out.println("Number is positive and even");
+}
+else {
+System.out.println("Number is positive and odd");
+}
+  }
+}
+
+
+
+//Task6
+
+import java.util.Scanner;
+public class assingment02{
+  public static void main(String [] args){
+ Scanner sc= new Scanner(System.in);
+ System.out.println("Enter a number");
+int num= sc.nextInt();
+if (num<0){
+num= 2*num;
+ System.out.println("output: " +num); 
+}
+else if ((0<=num)&& (num<2)){
+  num=num+1;
+ System.out.println("output: " +num); 
+}
+else if (( 2<=num )&&(num<5)){
+ num=(int) (Math.pow(num,2)-1);
+System.out.println("output: " +num);
+  }
+else {
+ num=(int) (3*(Math.pow(num,2))+2);
+ System.out.println("output: " +num);
+  }
+}
+}
+
+
+//Task7
+
+import java.util.Scanner;
+public class assingment02{
+  public static void main(String [] args){
+ Scanner sc= new Scanner(System.in);
+ System.out.println("Enter your payment");
+  double payment= sc.nextDouble();
+ System.out.println("Enter your age");
+ int age = sc.nextInt();
+ double tax;
+ if((age<18) || (payment<10000)){
+ System.out.println("Your tax amount is 0 Tk");
+ }
+ else if  ((payment>=10000) && (payment<=20000)){
+ tax= ((payment*5)/100);
+   System.out.println("Your tax amount is " + tax + " Tk");
+ }
+     else{
+ tax= ((payment*10)/100);      
+ System.out.println("Your tax amount is " + tax + " Tk");
+     }
+              }
+}
+
+
+
+//Task8
+
+import java.util.Scanner;
+public class assingment02{
+  public static void main(String [] args){
+ Scanner sc= new Scanner(System.in);
+  System.out.println("Enter a number");
+ float num1= sc.nextFloat();
+ System.out.println("Enter a number");
+ float num2= sc.nextFloat();
+ System.out.println("Enter a number");
+ float num3= sc.nextFloat();
+  if((num1>num2)&& (num1>num3)){
+   System.out.println("Maximum number is " + num1);
+ }
+ else if ((num2>num3)&&(num2>num1)){
+ System.out.println("Maximum number is " +num2);
+ }
+          else {
+  System.out.println("Maximum number is " +num3);
+          }
+  if((num1<num2)&& (num1<num3)){
+   System.out.println("Minimum number is " + num1);
+ }
+ else if ((num2<num3)&&(num2<num1)){
+ System.out.println("Minimum number is " +num2);
+ }
+          else {
+  System.out.println("Minimum number is " +num3);
+          }
+          }
+}         
+
+
+
+//Task9
+
+import java.util.Scanner;
+public class assingment02{
+  public static void main(String [] args){
+ Scanner sc= new Scanner(System.in);
+  System.out.println("Enter first side of a triangle");
+ int side1= sc.nextInt();
+  System.out.println("Enter second side of a triangle");
+ int side2= sc.nextInt();
+  System.out.println("Enter third side of a triangle");
+ int side3= sc.nextInt();
+ if ((side1==side2)&&(side2==side3)&&(side1==side3)){
+  System.out.println("This is a Equilateral triangle");
+ }
+ else if ((side1==side2)||(side2==side3)||(side1==side3)){
+   System.out.println("This is a Isosceles triangle");
+ }
+ else{
+ System.out.println("This is a Scalene triangle");
+}
+  }
+}
+
+
+
+
+
+
+//Task10
+
+import java.util.Scanner;
+public class assingment02{
+  public static void main(String [] args){
+ Scanner sc= new Scanner(System.in);
+ System.out.println("Enter the amount the customer need to pay(Taka)");
+ int taka= sc.nextInt();
+ System.out.println("Enter the amount, customer gave(Taka)");
+  int takaC= sc.nextInt();
+  int returnedTaka;
+  if (taka>takaC){
+   returnedTaka = taka-takaC;
+   System.out.println("Please pay "+returnedTaka+ " taka more.");
+  }
+  else if(taka==takaC){
+  System.out.println("The returned amount is 0 Taka");
+  }
+  
+  else{
+  returnedTaka = takaC-taka;
+  System.out.println("The returned amount is "+ returnedTaka+ " Taka"); 
+   int note100 = returnedTaka/100;
+ int extra100=  returnedTaka%100;
+  int note50 = extra100 /50;
+ int extra50=  extra100 %50;
+  int note20 = extra50 /20;
+ int extra20=  extra50 %20; 
+  int note10 = extra20 /10;
+ int extra10= extra20 %10;
+  int coin5 =extra10 /5;
+ int extra5=  extra10 %5;
+  int coin2 = extra5 /2;
+ int extra2=  extra5 %2; 
+  int coin1 = extra2/1;
+ int extra1= extra2 %1; 
+  
+ System.out.println("100 taka note: "+ note100);
+ System.out.println("50 taka note: "+ note50);
+ System.out.println("20 taka note: "+ note20);
+ System.out.println("10 taka note: "+ note10);
+ System.out.println("5 taka coin: "+ coin5);
+ System.out.println("2 taka coin: "+ coin2);
+ System.out.println("1 taka coin: "+coin1);
+  
+  }
+
+
+  }
+}
+
+
+
+//Task11
+
+import java.util.Scanner;
+public class assingment02{
+  public static void main(String [] args){
+ Scanner sc= new Scanner(System.in);
+ System.out.println("Enter first number");
+ int num1= sc.nextInt();
+  System.out.println("Enter second number");
+   int num2= sc.nextInt();
+    System.out.println("Enter third number");
+     int num3= sc.nextInt(); 
+     if((num1==num2)&&(num2==num3)&&(num1==num3)){
+      System.out.println("All numbers are equal");
+     }   
+     else if ((num1==num2)||(num2==num3)||(num1==num3)){
+      System.out.println("Neither all are equal nor different");
+     }
+     else {
+     System.out.println( "All numbers are different");
+     }
+  }
+}

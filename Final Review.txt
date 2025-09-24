@@ -1,0 +1,339 @@
+//Task 02
+
+public class emni22{
+public static void main(String [] args){
+String S = "abababa";
+String S1 = "aba" ;
+String S2 = "a";
+
+modifyStrings(S, S1, S2);
+}
+
+public static void modifyStrings(String s, String s1, String s2){
+String result="";  
+int i=0; 
+while(i<=s.length()-s1.length()){ //i=7 <7-3
+  boolean match=true;
+  for(int j=0; j<s1.length(); j++){ //3<3
+    if(s.charAt(i+j)!=s1.charAt(j)){ //4+2 [a] -- 2 [a] not true
+   match=false;
+  break;
+  }
+  }
+  if(match==true){ //true
+  result+=s2;  //a
+  i+=s1.length();  //i=0+7                  result=aba
+  }
+  else{
+  result+=s.charAt(i); //ab
+  i+=1;  //i=3+1=4
+  }
+}
+while(i<s.length()){ //7<7
+result+=s.charAt(i); 
+i++;
+}
+System.out.print(result); 
+}
+}
+
+
+
+//task 03
+
+import java.util.Scanner;
+public class emni{
+public static void main(String [] args){
+Scanner sc= new Scanner(System.in);
+String [] array= new String [3];    //array nilam as a string
+for(int i=0; i<array.length; i++){  //array er elements gula loop er bhitore nicchi
+array[i] =sc.nextLine();
+}
+int validcount=0;  //just a counter
+for(int i=0; i<array.length; i++){  //array er element gula k string er bhitor dicchi
+String str =array[i];
+if(validEmail(str)==true){  //jodi true hoy tailei count hobe
+validcount++;
+}
+}
+System.out.println(validcount);
+}
+public static boolean validEmail(String str){
+int atthefirst=str.indexOf('@');   // first theke @ khujbe kon index e ase
+int lastdot=str.lastIndexOf('.');  //last theke . khujbe kon index e ase
+if(atthefirst==-1){   //index e jodi error na dekhano lage tai java -1 show kore
+return false;
+}
+if(str.length()<3){  //dot, @,letter mile minimum 3 ta thakai lagbe
+return false;
+}
+char firstletter= str.charAt(0);
+if(!((firstletter>='a' && firstletter<='z') ||(firstletter>'A' && firstletter<'Z') )){ //first character diye shuru hoite hobe
+return false;
+}
+if(atthefirst==0 || atthefirst==str.length()-1){  //index 0 howa jabena and last o howa jabena
+return false;
+}
+if(lastdot<atthefirst+2){  //@er age thakte parbe na
+return false;
+}
+if(lastdot>=str.length()-1){  //dot last e thakte parbe na
+return false;
+}
+return true;
+}
+}
+
+
+
+//task 04
+
+public class emni22{
+  public static void main(String [] args){
+
+    
+boolean check = isHappyNumber(82);
+System.out.println(check);
+} 
+  
+public static int sumNum(int num){
+int sum=0;
+while(num>0) {
+int digit=num%10;
+sum+=digit*digit;
+num/=10;
+}
+return sum;
+}
+public static boolean isHappyNumber(int num){
+
+int result= sumNum(num);
+while(result>9){
+result=sumNum(result);
+}
+if(result==1){
+return true;
+}
+else{
+return false;
+}
+}
+}
+
+//Task 07
+
+
+public class emni{
+  public static void main(String [] args){
+int arr[] = {6, 13, 28, 17, 3, 9, 11, 23, 10, 29, 12, 7}  ;
+  
+
+
+System.out.println("Prime numbers in the array:");
+for(int i=0; i<arr.length; i++){ //2
+ boolean isPrime= true;
+for(int j=2; j<arr[i]; j++){ //2 ; 13
+    if(arr[i]%j==0){  // 13%3
+    isPrime= false;
+    break;
+    }
+    }
+     if(isPrime){
+  System.out.println("prime "+i+" : "+arr[i]);
+  }
+      }
+
+
+
+System.out.println("\nPerfect numbers in the array:");
+for (int i = 0; i < arr.length; i++) {
+   int sum = 0;
+
+  for (int j = 1; j < arr[i]; j++) {
+   if (arr[i] % j == 0) {
+    sum += j;
+   }
+  }
+if (sum == arr[i]) {
+System.out.println(i + " : " + arr[i]);
+   }
+ }
+ }
+}
+
+
+//Task 09
+
+
+public class emni{
+  public static void main(String [] args){
+
+char[] studentGrades = new char[]{'A', 'A', 'A', 'B', 'C', 'U', 'Z'};
+int[] studentScores = new int[7];
+  getScores(studentGrades, studentScores);
+  System.out.println("Output expectation");
+  for(int i=0; i<studentScores.length; i++){
+    System.out.println(studentScores[i]);
+  }
+  }
+  public static void getScores(char[] studentGrades, int[] studentScores){
+    for(int idx=0; idx<studentGrades.length; idx++) {
+       char StudentGrades = studentGrades[idx];
+      
+      if(StudentGrades=='A'){
+      studentScores [idx]=100;
+      }
+      else if(StudentGrades=='B'){
+      studentScores [idx]=90;
+      }
+      else if(StudentGrades=='C'){
+      studentScores [idx]=70;
+      }
+      else{
+      studentScores [idx]=0;
+      }
+    }
+  
+  }
+}
+
+
+//Task 10
+
+
+public class emni{
+public static void main(String [] args){
+
+double t = convertToCm(16);
+System.out.println(t + " cm");
+
+double [] cheetos_inches = new double[]{10.0, 12.0, 14.0, 16.0, 18.0};
+double averageLength = findAvgCm(cheetos_inches);
+System.out.printf("The average Cheeto length is %.2f cm\n",averageLength );
+
+}
+  
+  
+//A
+  
+  public static double convertToCm(double x){
+    x=2.54*x;
+    return x;
+  }
+//B
+  
+  public static double findAvgCm(double [] inchesarray){
+  //System.out.print(inchesarray);
+    double sum=0.0;
+
+    for(int i=0; i<inchesarray.length;i++){
+     double emnii=convertToCm(inchesarray[i]);
+     sum+=emnii;
+    }
+     double avg=sum/5.0;
+     return avg;
+} 
+}
+
+
+
+//task 03
+
+public class emni22{
+public static void main(String [] args){
+String [] email_list = {"abc@gmail.com", "!@cv.bd",  "123cse@bracu.ac.bd"};
+for (int i=0; i<email_list.length; i++){
+boolean valid=(isValid(email_list[i]));
+if(valid){
+count++;
+}
+System.out.print(count);
+}
+
+  
+
+}
+
+public static boolean isValid(String email){
+boolean hasat= false;
+boolean dotafterat=false;
+boolean first=false;
+boolean last=false;
+if(email.charAt(0)== a z A Z){
+first=true;
+}
+if(email.charAt(email.length)){
+last=true;
+}
+for(int i=1; i<email.length-1; i++){
+  if(email.charAt(i)=='@'){
+  hasat=true; 
+  idx=i;
+  }
+  for(int j=idx+1; j<email.length-1; j++){
+  dotafterat=true;
+  }  
+  if(first=true && last=true &&   hasat=true &&  dotafterat=true) {
+  return true;
+  }
+  else{
+  return false;
+  }
+}
+}
+}
+
+
+
+//Task 05
+
+public class emni22{
+public static void main(String [] args){
+
+String decimal = toDecimal("1010");
+System.out.println(decimal);
+String hex = toHex(decimal);
+System.out.println(hex);
+
+}
+public static String toDecimal(String a){  
+  int sum=0;
+int power=0;
+for(int i=a.length()-1;i>=0; i--){  //i=0
+  if(a.charAt(i)=='1'){ //1
+  sum+=Math.pow(2,power);  //power=2   //sum=0+2+
+    power++;
+  }
+else{
+power++;  //power=2                                        //power=2
+}                                                          //sum=2
+String x=Integer.toString(sum);
+return x;
+}
+}
+
+public static String toHex(String s){  
+  for(int i=0; i<s.length(); i++){
+ s=s.charAt(i);
+int x = s%16;
+x = s/16;
+}
+  if(x==10){
+  return "A";
+  }
+}
+
+//2^3+2^2+2^1+2^0 
+}
+
+
+
+
+
+
+
+
+
+
+
+

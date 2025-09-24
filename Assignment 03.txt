@@ -1,0 +1,371 @@
+//Task 01(a)
+
+public class Assignment3{
+public static void main (String[] args){
+  for(int num=24; num>-6; num=num-6){
+  System.out.print(num +"," );
+  }       
+ System.out.print(-6);      
+ }
+} 
+
+
+//Task 01(b)
+
+public class Assignment3{
+public static void main (String[] args){
+int initial=9;
+int num=0;
+for(int i=1;i<=6;i++){
+  if(i%2==0){
+  num=initial*(i+1);
+    num=num*(-1);
+  }
+  else{
+  num=initial*(i+1);
+  }
+  if (i!=6){
+  System.out.print(num+ ", ");
+}
+  else{
+    System.out.print(num);
+  }
+}  
+  }
+}
+
+
+
+//Task 02
+
+import java.util.Scanner;
+public class Assignment3{
+public static void main (String[] args){
+  Scanner sc= new Scanner(System.in);
+ System.out.println("Enter a number");
+ int num= sc.nextInt();
+ int sum=0;
+ for(int i=0; i<=num; i++){
+   sum=sum+i;
+ }
+ System.out.println("The sum of "+ num+" no is: "+ sum );
+ double sum1=sum;
+ double Average= sum/num;
+ System.out.println("The Average "+ num+" is: "+ Average );
+ }
+} 
+
+
+//Task 03
+
+public class Assignment3{
+public static void main (String[] args){
+ int sum=0;
+ for(int i=0; i<=600; i++){
+   if(i%7==0 && i%9==0){
+   sum=sum+i;
+   }
+ }
+ System.out.println( sum );
+ 
+ }
+} 
+
+
+//Task 04
+
+public class Assignment3{
+public static void main (String[] args){
+ int sum=0;
+ for(int i=0; i<=600; i++){
+   if(i%7==0 || i%9==0){
+   sum=sum+i;
+   }
+ }
+ System.out.println( sum );
+ 
+ }
+} 
+
+
+//Task 05
+
+public class Assignment3{
+public static void main (String[] args){
+ int sum=0;
+ for(int i=0; i<=600; i++){
+   if((i%7==0 && i%9!=0) ||(i%7!=0 && i%9==0)) {
+   sum=sum+i;
+   }
+ }
+ System.out.println( sum );
+ 
+ }
+} 
+
+
+//Task 06
+
+import java.util.Scanner;
+public class Assignment3{
+public static void main (String[] args){
+Scanner sc= new Scanner(System.in);
+  System.out.println("Enter the last number");
+ int num= sc.nextInt(); 
+int sum=0;
+for(int i=1; i<=num; i++){
+  if(i%2!=0){
+  sum=sum+(i*i);
+  }
+  else{
+  sum=sum-(i*i);
+  }
+}
+System.out.println(sum);
+  }
+}
+
+
+//Task 07
+
+import java.util.Scanner;
+public class Assignment3{
+public static void main (String[] args){
+Scanner sc= new Scanner(System.in);
+ int num= sc.nextInt();
+for(int i=0; i<=num; i++){
+   if(i%5==0 && i%3!=0){
+  System.out.println( i );
+   }
+  }
+}
+}
+
+
+//Task 08
+
+import java.util.Scanner;
+public class Assignment3{
+public static void main (String[] args){
+Scanner sc= new Scanner(System.in);
+Boolean positive = true;
+while(positive){
+  System.out.println("Enter a number: ");
+  int num=sc.nextInt();
+  if(num>0){
+  System.out.println(num+"^2= "+num*num);
+  }
+  else{
+  break;
+  }
+}
+}
+}
+
+
+//Task 09
+
+import java.util.Scanner;
+public class Assignment3{
+public static void main (String[] args){
+Scanner sc= new Scanner(System.in);
+System.out.println("Enter an integer");
+int num= sc.nextInt();
+int poscounter=0;
+int negcounter=0;
+for(int i=1; i<=num; i++){
+ System.out.println("Enter a number " + i+ ": ");
+  int nom= sc.nextInt(); // Nom is the input value
+  if(nom>=0){
+  poscounter++ ;
+  }
+  else if(nom<0){
+negcounter++ ;
+}
+}
+ System.out.println(poscounter+ " Non Negative Numbers");
+System.out.println(negcounter+ " Negative Numbers");
+}
+}
+
+
+//Task 10
+
+import java.util.Scanner;
+public class Assignment3{
+public static void main (String[] args){
+Scanner sc= new Scanner(System.in);
+System.out.println("Enter number of terms");
+int num= sc.nextInt();
+int sum=0;
+for(int i=1; i<=((2*num)-1); i=i+2){
+   System.out.println(i);
+ sum=sum+i;
+  }
+ System.out.println("The Sum of odd Natural Numbers up to "+num+" is: "+sum);
+  }
+}
+
+
+//Task 11
+
+import java.util.Scanner;
+public class Assignment3{
+public static void main (String[] args){
+Scanner sc= new Scanner(System.in);
+int sum=0;
+for (int i=1; i<=10; i++){
+ System.out.println("Enter Number: ") ;
+int number= sc.nextInt();
+sum=sum+number;
+System.out.println("Sum = "+ sum);
+}
+}
+}
+
+
+//Task 12
+
+import java.util.Scanner;
+public class Assignment3{
+public static void main (String[] args){
+Scanner sc= new Scanner(System.in);
+System.out.println("Enter a number");
+int num= sc.nextInt();
+System.out.println("Divisors of "+ num+ " :");
+for(int count=1; count<=num; count++){
+  if(num%count==0){
+     System.out.println(count);
+  }
+}
+}
+}
+
+
+//Task 13
+
+import java.util.Scanner;
+public class Main{
+  public static void main(String [] args){
+  Scanner sc= new Scanner (System.in);
+  System.out.println("Enter a number:");
+  int x= sc.nextInt();        // user theke input newa number
+int digit=0;             //mod korar por store hobe tai rakhsi
+ int digitcount=0;      //koyta digit ase oitar counter
+ while(x>0){       //totokhon cholbe jotokhon user theke newa number 0 na hoy  
+   digit=x%10;       // last digit ber korsi
+     digitcount++;    // ejonno digit counter barse
+ x=x/10;         // ekhon number choto kore disi
+ }
+ System.out.print(digitcount);    //last jei porjonto digit count hoise oita print korsi
+  }
+}
+
+
+/Task 14
+
+import java.util.Scanner;
+public class Assignment3{
+public static void main (String[] args){
+Scanner sc= new Scanner(System.in);
+System.out.println("Enter a number");
+int num= sc.nextInt();
+int digit;
+int reminder=0;
+int numd = num;
+for (digit=0; numd > 0; digit++){
+numd = numd / 10;
+}
+for(int i=1; i<=digit; i++){
+reminder= num%10;
+num=num/10;
+if (i!=digit){
+System.out.print(reminder+",");
+}
+else{
+System.out.print(reminder);
+}
+}
+}
+}
+
+
+//Task 15
+
+import java.util.Scanner;
+public class Assignment3{
+public static void main (String[] args){
+Scanner sc= new Scanner(System.in);
+System.out.println("Enter a number");
+int num= sc.nextInt();
+int digit;
+int reminder=0;
+int numd = num;
+for (digit=0; numd > 0; digit++){
+numd = numd / 10;
+}
+int power = 1;
+for(int j=1; j<digit; j++){
+    power = power*10;
+  }
+for(int i=1; i<=digit; i++){
+  int left = num/power;
+  reminder = num%power;
+  num= reminder;
+  power=power/10;
+if (i!=digit){
+System.out.print(left+",");
+}
+else{
+System.out.print(left);
+}    
+}
+}
+}
+
+
+
+//Task 16
+
+import java.util.Scanner;
+public class Assignment3{
+public static void main (String[] args){
+Scanner sc= new Scanner(System.in);
+System.out.println("Enter a number");
+int num= sc.nextInt();
+boolean isPrime  = true;
+int sum = 1;
+if(num==1){
+System.out.println(num+" is not a prime number");
+}
+else if(num==2){
+System.out.println(num+" is a prime number");
+}
+else if(num==3){
+System.out.println(num+" is a prime number");
+}
+else {
+ for(int i=2; i<num; i++){
+  if(num%i==0){
+  sum = sum+i; 
+  isPrime= false;
+  }
+ }
+if(isPrime==true){
+System.out.println(num+" is a prime number");
+}
+else{
+System.out.println(num+" is not a prime number");
+  }
+}
+if(sum == num){
+  System.out.println(num+" is a perfect number");
+ }
+else{
+  System.out.println(num+" is not a perfect number");
+}
+}
+}
+
+
+

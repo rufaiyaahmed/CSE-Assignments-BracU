@@ -1,0 +1,252 @@
+//Task 01
+
+import java.util.Scanner;
+public class Assignment5{
+public static void main (String[] args){
+  Scanner sc= new Scanner(System.in);
+ System.out.println("Enter a number");
+ int num= sc.nextInt();
+ for(int i=1; i<=num; i++){
+ System.out.print(i);
+ }
+}
+}
+
+
+//Task 02
+
+import java.util.Scanner;
+public class Assignment5{
+public static void main (String[] args){
+  Scanner sc= new Scanner(System.in);
+ System.out.println("Enter a number");
+ int num= sc.nextInt();
+ System.out.println("Enter a number");
+ int num2= sc.nextInt();
+   for(int i=1; i<=num; i++){
+  for(int j=1; j<=num2; j++){
+     System.out.print(j);
+}
+    System.out.println(" ");
+ }
+}
+}
+
+
+
+//Task 03
+
+import java.util.Scanner;
+public class Assignment5{
+public static void main (String[] args){
+  Scanner sc= new Scanner(System.in);
+ System.out.println("Enter a number");
+ int num= sc.nextInt();
+ for(int i=1; i<=num; i++){
+  for(int j=1; j<=i; j++){
+     System.out.print(j);
+
+  }
+ System.out.println(" ");   
+ }
+}
+}
+
+
+
+//Task 05
+
+import java.util.Scanner;
+public class Assignment5{
+public static void main (String[] args){
+  Scanner sc= new Scanner(System.in);
+ System.out.println("Enter a number");
+ int num= sc.nextInt();
+ for(int i=1; i<=num; i++){
+    for(int j=1; j<=num-i ; j++){
+    System.out.print(" ");
+    }
+    for(int k=1; k<=2*i - 1; k++){
+      System.out.print(k); 
+    }
+    System.out.println(); 
+ }
+}
+}
+
+
+
+//Task 06
+
+import java.util.Scanner;
+public class Assignment5{
+public static void main (String[] args){
+  Scanner sc= new Scanner(System.in);
+ System.out.println("Enter a number");
+ int num= sc.nextInt();
+ for(int i=1; i<=num; i++){  //row
+    for(int j=1; j<=num-i ; j++){  //space
+    System.out.print(" ");
+    }
+    for(int k=1; k<=2*i - 1; k++){  //column
+      System.out.print(k); 
+    }
+    System.out.println(); 
+ }
+ for(int i=1; i<=num; i++){
+   for(int j=1; j<= i ; j++){
+       System.out.print(" ");
+  }
+      for(int k=1; k<=2*(num-i) - 1; k++){
+      System.out.print(k); 
+    } 
+   System.out.println(); 
+ }
+}
+}
+
+
+
+
+//Task 07
+
+import java.util.Scanner;
+public class Assignment5{
+public static void main (String[] args){
+  Scanner sc= new Scanner(System.in);
+ System.out.println("Enter a number");
+ int num= sc.nextInt();
+ System.out.println("Enter a number");
+ int num2= sc.nextInt();
+   for(int i=1; i<=num; i++){
+  for(int j=1; j<=num2; j++){
+    if(i==1 || i==num || j==1 || j==num2){
+     System.out.print(j);
+}
+  else{
+      System.out.print(" ");
+  }
+  }
+    System.out.println(" ");
+ }
+}
+}
+
+
+
+
+
+//Task 08
+
+import java.util.Scanner;
+public class Assignment5{
+public static void main (String[] args){
+  Scanner sc= new Scanner(System.in);
+ System.out.println("Enter a number");
+ int num= sc.nextInt();
+ for(int i=1; i<=num; i++){
+  for(int j=1; j<=i; j++){
+    if(i==num || j==1 || j==i){
+     System.out.print(j);
+    }
+    else{
+    System.out.print(" ");   
+    }
+  }
+ System.out.println(" ");   
+ }
+}
+}
+
+
+
+
+
+//Task 10
+
+import java.util.Scanner;
+public class Assignment5{
+public static void main (String[] args){
+  Scanner sc= new Scanner(System.in);
+ System.out.println("Enter a number");
+ int num= sc.nextInt();
+ for(int i=1; i<=num; i++){
+    for(int j=1; j<=num-i ; j++){
+    System.out.print(" ");
+    }
+    for(int k=1; k<=2*i - 1; k++){
+      if(i==num || k==1 || k==2*i-1){
+      System.out.print(k); 
+    }
+      else{
+      System.out.print(" ");
+      }
+    }
+    System.out.println(); 
+ }
+}
+}   
+
+
+
+
+//Task 11
+
+import java.util.Scanner;
+public class Assignment5{
+public static void main (String[] args){
+  Scanner sc= new Scanner(System.in);
+ System.out.println("Enter a number");
+ int num= sc.nextInt();
+ for(int i=1; i<=num; i++){  //row
+    for(int j=1; j<=num-i ; j++){  //space
+    System.out.print(" ");
+    }
+    for(int k=1; k<=2*i - 1; k++){  //column
+      if(k==1 || k==2*i - 1){
+      System.out.print(k); 
+    }
+      else{
+      System.out.print(" ");
+      }
+    }
+    System.out.println(); 
+ }
+ for(int i=1; i<=num; i++){
+   for(int j=1; j<=i ; j++){
+       System.out.print(" ");
+  }
+      for(int k=1; k<=2*(num-i) - 1; k++){
+        if(k==1 || k==2*(num-i) - 1){
+        System.out.print(k); 
+    } 
+       else{
+       System.out.print(" "); 
+      }
+      }
+   System.out.println(); 
+ 
+}
+}
+}
+
+
+
+//Task 12
+
+import java.util.Scanner;
+public class Assignment5{
+public static void main (String[] args){
+  Scanner sc= new Scanner(System.in);
+ System.out.println("Enter a number");
+ int num= sc.nextInt();
+ for(int i=1; i<=num; i++){
+   System.out.print(i);
+ }
+ for(int i =num-1; i>=1; i--){
+   System.out.print(i);
+        }
+   System.out.println();
+}
+}
+ 

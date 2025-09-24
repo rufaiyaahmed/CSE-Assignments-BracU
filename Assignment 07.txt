@@ -1,0 +1,337 @@
+//Task 01
+
+
+import java.util.Arrays;
+import java.util.Scanner;
+public class Assignment07{
+  public static void main(String []args){
+  Scanner sc= new Scanner(System.in);
+    System.out.println("Enter the size of the array");
+  int num=sc.nextInt();
+  int [] array= new int [num];
+ for(int index=0; index<array.length; index++){
+  System.out.println("Enter a number: ");
+    array [index]= sc.nextInt();
+ }
+  System.out.println("The elements of the array are:");
+ for(int i=0; i<array.length; i++){
+ System.out.println(i+": "+array[i]);
+  }
+  int [] newarray= new int [num+1];
+   for(int j=0; j<array.length; j++){
+   newarray[j]=array[j];
+  }
+  System.out.println("Enter another number");
+  newarray[newarray.length - 1] = sc.nextInt();
+ System.out.println("After resizing the array: ") ;
+  System.out.print(Arrays.toString(newarray));
+    }
+}
+
+
+//Task 02
+
+
+import java.util.Arrays;
+import java.util.Scanner;
+public class Assignment07{
+  public static void main(String []args){
+  Scanner sc= new Scanner(System.in);
+   int [] arr=  {9, -5, 7, 9, -5, 5, 7};
+ System.out.println("Before removing duplicates: "); 
+  System.out.println(Arrays.toString(arr)); 
+int i=0;
+int j=i;
+  for(i=0; i<arr.length; i++){
+   for(j=i+1; j<arr.length; j++){
+     if(arr[i]==arr[j]){
+     arr[j]=0;
+     }
+      }
+   }
+  System.out.println("After replacing duplicates with 0: ");
+  System.out.println(Arrays.toString(arr)); 
+  }
+}
+
+
+//Task 03(Reversed using a new array)
+
+
+import java.util.Arrays;
+import java.util.Scanner;
+public class Assignment07{
+  public static void main(String []args){
+  Scanner sc= new Scanner(System.in);
+    System.out.println("Enter the size of the array");
+  int N=sc.nextInt();
+  int [] array= new int [N];
+  int [] newarray= new int [N];
+  int j=0;
+    for(int index=0; index<array.length; index++){
+   System.out.println("Enter a number");
+       array[index]= sc.nextInt();
+  }
+  for(int i=array.length-1; i>=0; i-- ){
+ newarray[j]=array[i];
+  j++;
+  }
+      System.out.println("Reversed using a new array: ");
+    System.out.println(Arrays.toString(newarray));
+        }
+      }
+  
+
+
+//Task 03 (Reversed the original array)
+
+
+import java.util.Arrays;
+import java.util.Scanner;
+public class Assignment07{
+  public static void main(String []args){
+  Scanner sc= new Scanner(System.in);
+    System.out.println("Enter the size of the array");
+  int N=sc.nextInt();
+  int [] array= new int [N];
+  int j=0;
+    for(int index=0; index<array.length; index++){
+   System.out.println("Enter a number");
+       array[index]= sc.nextInt();
+  }
+  for(int i=array.length-1; i>=array.length/2; i-- ){
+  int temp=array[j];
+    array[j]=array[i];
+   array[i]=temp;
+    j++;
+  }
+      System.out.println("Reversed the original array: ");
+    System.out.println(Arrays.toString(array));
+        }
+      }
+  
+
+//Task 04
+
+import java.util.Arrays;
+import java.util.Scanner;
+public class Assignment07{
+  public static void main(String []args){
+  Scanner sc= new Scanner(System.in);
+  int N= sc.nextInt(); 
+  int [] array= new int [N]; 
+  for(int index=0; index<array.length; index++){
+  array[index]= sc.nextInt();
+  }
+  System.out.println("Original array: "); 
+  System.out.println(Arrays.toString(array)); 
+for(int i=0; i<array.length; i++){
+  if(array[i]>0){
+     array[i]=1;
+     }
+  else{
+  array[i]=0;
+  }
+      }
+  System.out.println("After modifying: ");    
+System.out.println(Arrays.toString(array)); 
+  }
+}
+
+
+
+//Task 05
+
+import java.util.Arrays;
+import java.util.Scanner;
+public class Assignment07{
+  public static void main(String []args){
+  Scanner sc= new Scanner(System.in);
+  boolean flag=false;
+  System.out.println("Enter a number");
+  int num= sc.nextInt();
+  System.out.println("Enter the size of the Array");
+  int N= sc.nextInt(); 
+  int [] array= new int [N]; 
+int index=0;
+  for(index=0; index<array.length; index++){
+  System.out.println("Enter a element of the Array");
+   array[index]= sc.nextInt();
+  }
+    if(array[index]== num){
+  flag=true;
+  break;
+  }
+ 
+
+  System.out.println(num+" is at index "+index);
+  }
+}
+
+
+
+//Task 06
+
+
+import java.util.Arrays;
+import java.util.Scanner;
+public class Assignment07{
+  public static void main(String []args){
+  Scanner sc= new Scanner(System.in);
+    System.out.println("Enter the size of the array");
+  int size=sc.nextInt();
+  double [] array= new double [size];
+double sum=0.0d;
+double average=0.0d;
+int maxindex=0;
+int minindex=0;
+  for(int i=0; i<array.length; i++){
+   System.out.println("Enter a number");
+    array[i] =sc.nextDouble();
+  }
+  double max=array[0];
+    double min=array[0];
+  int j=0;
+    for(j=0; j<array.length; j++){
+ if(array[j]> max){
+  max=array[j];
+  maxindex=j;
+  }
+   if(array[j]<min){
+     min=array[j];
+  minindex=j;
+   }
+sum=sum+array[j];
+  average=sum/size;
+  }
+     System.out.println("Maximum element "+max+" found at index "+ maxindex);
+  System.out.println("Minimum element "+min+" found at index "+ minindex); 
+  System.out.println(sum);
+    System.out.println(average);
+  }
+}
+
+
+//Task 07
+
+
+import java.util.Arrays;
+import java.util.Scanner;
+public class Assignment07{
+  public static void main(String []args){
+  Scanner sc= new Scanner(System.in);
+    System.out.println("Enter the size of the array");
+  int N=sc.nextInt();
+  int [] array= new int [N];
+ int i=0;
+int j=i;
+ int counter=0;
+for(int index=0; index<array.length; index++){
+   System.out.println("Enter a number");
+       array[index]= sc.nextInt();
+  }
+  System.out.println("Original array: "); 
+  System.out.println(Arrays.toString(array)); 
+int k=0;
+for (i = 0; i < N; i++) {
+  boolean duplicate = false;
+  for (j = 0; j < i; j++) {  
+  if (array[i] == array[j]) {
+  duplicate = true;
+   break;
+  }       
+  }
+  if (!duplicate){
+  counter++;
+  }
+}
+  int [] newarray= new int [counter];
+  for (i = 0; i < N; i++) {
+  boolean duplicate2 = false;
+  for (j = 0; j < i; j++) {  
+  if (array[i] == array[j]) {
+  duplicate2 = true;
+   break;
+  }       
+  }
+  if (!duplicate2) {
+  newarray[k] = array[i];
+  k++;
+}
+}
+
+ System.out.println("New array: ");
+ System.out.println(Arrays.toString(newarray));      
+ }
+  }
+
+
+
+
+//Task 09
+
+
+import java.util.Arrays;
+import java.util.Scanner;
+public class Assignment07{
+  public static void main(String []args){
+  Scanner sc= new Scanner(System.in);
+    System.out.println("Enter the size of the array");
+  int N=sc.nextInt();
+  int [] array= new int [N];
+     for(int index=0; index<array.length; index++){
+   System.out.println("Enter a number");
+       array[index]= sc.nextInt();
+  }
+  System.out.println("Original array: "); 
+  System.out.println(Arrays.toString(array)); 
+  for(int i=0; i<array.length-1; i++){
+  int maxindex=i;
+  for(int j=i+1; j<array.length; j++){
+    if(array[j]>array[maxindex]){
+    maxindex=j;
+    }
+  }
+  int temp=array[maxindex];
+  array[maxindex]=array[i];
+  array[i]=temp;
+  }
+    System.out.println("Sorted Array: ");
+    System.out.println(Arrays.toString(array));
+        }
+      }
+  
+
+
+
+//Task 10
+
+
+import java.util.Arrays;
+import java.util.Scanner;
+public class Assignment07{
+  public static void main(String []args){
+  Scanner sc= new Scanner(System.in);
+    System.out.println("Enter the size of the array");
+  int N=sc.nextInt();
+  int [] array= new int [N];
+     for(int index=0; index<array.length; index++){
+   System.out.println("Enter a number");
+       array[index]= sc.nextInt();
+  }
+  System.out.println("Original array: "); 
+  System.out.println(Arrays.toString(array)); 
+  for(int i=0; i<array.length-1; i++){
+      for(int j=0;j<array.length-i-1; j++){
+        if(array[j]>array[j+1]){
+        int temp=array[j];
+        array[j]=array[j+1];
+        array[j+1]=temp;
+        }
+      }
+    }
+    System.out.println("Sorted Array: ");
+    System.out.println(Arrays.toString(array));
+        }
+      }
+  
